@@ -1,0 +1,60 @@
+🍕 Pizza Sales Analysis
+
+This repository contains SQL scripts for analyzing pizza sales data. The analysis covers key performance indicators (KPIs), sales trends, and top-performing products, providing valuable insights into customer behavior and business performance.
+
+📂 Repository Contents
+
+Pizza sales.sql → SQL script that:
+
+Prepares and cleans the dataset.
+
+Calculates KPIs such as revenue, average order value, and pizzas sold.
+
+Analyzes hourly and weekly sales trends.
+
+Breaks down sales by category and size.
+
+Identifies top pizzas by revenue, quantity, and orders.
+
+🛠️ Setup Instructions
+
+Import the dataset into your MySQL database under the schema pizza.
+
+Run the provided SQL script Pizza sales.sql.
+
+The script will:
+
+Convert and clean date fields.
+
+Generate KPIs and insights through queries.
+
+📊 Analysis Performed
+🔑 KPIs
+
+Total Revenue
+
+Average Order Value
+
+Total Pizzas Sold
+
+Total Orders
+
+Average Pizzas per Order
+
+⏰ Trend Analysis
+
+Hourly Trend – pizzas sold per hour of the day.
+
+Weekly Trend – total orders by week and year.
+
+🥇 Product Insights
+
+Sales by Pizza Category – contribution of each category to revenue.
+
+Sales by Pizza Size – revenue distribution by pizza size.
+
+Top 5 Pizzas by Revenue
+
+Top 5 Pizzas by Quantity Sold
+
+Top 5 Pizzas by Total Orders
